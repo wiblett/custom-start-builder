@@ -1,4 +1,5 @@
-﻿using System;
+﻿// SPDX-License-Identifier: GPL-3.0-or-later
+using System;
 using Meitou.Data.Ui;
 using System.Collections.Generic;
 using System.Globalization;

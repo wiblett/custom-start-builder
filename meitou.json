@@ -1,0 +1,6 @@
+{
+  "id": "CustomStartBuilder",
+  "apiVersion": 3,
+  "assemblies": ["CustomStartBuilder.dll"],
+  "entry": "CustomStartBuilder.BuilderMod"
+}
