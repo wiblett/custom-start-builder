@@ -1,0 +1,5 @@
+/.gitattributes -text
+/LICENSE -text
+/LICENSE-EXCEPTION.md -text
+/meitou.json -text
+/packaging/README.rc2.md -text
